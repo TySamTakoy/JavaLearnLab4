@@ -1,0 +1,41 @@
+//получение технического имени
+GET http://localhost:8080/api/text-converter/technical-names
+
+###
+
+//получение описание конвертера wreduser
+GET http://localhost:8080/api/text-converter/description/wreduser
+
+###
+
+//получение описание конвертера capitalizing
+GET http://localhost:8080/api/text-converter/description/capitalizing
+
+###
+
+//получение описание конвертера soviet
+GET http://localhost:8080/api/text-converter/description/soviet
+
+###
+
+//конвертер wreduser
+POST http://localhost:8080/api/text-converter/convert?technicalName=wreduser
+Content-Type: text/plain
+
+Hello World
+
+###
+
+//конвертер capitalizing
+POST http://localhost:8080/api/text-converter/convert?technicalName=capitalizing
+Content-Type: text/plain
+
+Hello World
+
+###
+
+//конвертер soviet
+POST http://localhost:8080/api/text-converter/convert?technicalName=soviet
+Content-Type: text/plain
+
+Hello World
